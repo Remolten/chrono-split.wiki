@@ -1,6 +1,5 @@
-Welcome to the Chrono-Split wiki!
-
-Developers for Chrono-Split:
+## Welcome to the Chrono-Split wiki!
+**Developers for Chrono-Split:**
 
 -Remington Thurber
 
